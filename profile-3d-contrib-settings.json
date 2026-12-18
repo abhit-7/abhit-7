@@ -1,0 +1,12 @@
+[
+  {
+    "type": "normal",
+    "fileName": "signal.svg",
+    "backgroundColor": "#060607",
+    "foregroundColor": "#ededee",
+    "strongColor": "#f5a524",
+    "weakColor": "#5d6068",
+    "radarColor": "#f5a524",
+    "contribColors": ["#15161a", "#4a3410", "#8a5a12", "#c47f17", "#f5a524"]
+  }
+]

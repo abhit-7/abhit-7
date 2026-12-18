@@ -23,4 +23,8 @@
 <a href="https://github.com/abhit-7/mnist-classifier"><img src="assets/m-mnist.svg" width="49%" alt="mnist-classifier: a PyTorch network that reads handwritten digits, about 97% accuracy"></a>
 <img src="assets/m-bioreactor.svg" width="49%" alt="Bioreactor control: the temperature controller for a vaccine bioreactor at UCL">
 
+<img src="assets/t-activity.svg" width="100%" alt="03 Activity">
+
+<img src="profile-3d-contrib/signal.svg" width="100%" alt="My GitHub contributions as a 3D skyline, updated daily">
+
 <img src="assets/footer.svg" width="100%" alt="Toolbox: Python, TypeScript, C, C++, SQL, React, Next.js, FastAPI, PyTorch, pandas, Redis, Postgres, MQTT. Currently applying for 2027 spring weeks and internships.">
